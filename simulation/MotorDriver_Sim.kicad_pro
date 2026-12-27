@@ -1,0 +1,5 @@
+{
+  "meta": { "filename": "MotorDriver_Sim.kicad_pro", "version": 3 },
+  "schematic": { "drawing": { "default_line_thickness": 6.0 } },
+  "sheets": [ [ "00000000-0000-0000-0000-000000000000", "Root" ] ]
+}

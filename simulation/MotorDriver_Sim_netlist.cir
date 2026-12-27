@@ -1,0 +1,15 @@
+.title KiCad schematic
+.include "/home/davit/Downloads/Ubiquitous_Computing/simulation/kicad_sim/models/1N4148_onsemi.lib"
+.include "/home/davit/Downloads/Ubiquitous_Computing/simulation/kicad_sim/models/BC337-40_Philips.lib"
+.tran 20u 40m
+V1 /VDD 0 DC 3.3 
+V2 /GPIO 0 PULSE( 0 3.3 1m 10n 10n 20m 50m ) 
+R1 /GPIO /B 1k
+R3 /B 0 100k
+Q1 /MN /B 0 BC337-40
+L1 /M1 /MN 100u
+R2 /VDD /M1 40
+D1 /MN /VDD 1N4148
+C1 /VDD /MN 100n
+C2 /VDD 0 10u
+.end
