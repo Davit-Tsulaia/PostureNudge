@@ -9,7 +9,7 @@ Davit Tsulaia, Matrikelnummer 2827928
 - `firmware/posture_test_v1/`: my sketch, tested on a real XIAO MG24 (start-up calibration, 20° limit, 5 s hold, LED reminder, Serial Plotter output).
 - `firmware/posture_reminder_ai_draft/`: second version for the add-on board (motor on D10, button on D9). Written with AI help (Claude Code). Compiled only, **not tested on hardware**.
 - `kicad/`: KiCad 10 project of the add-on board (BC337 motor driver, 1N4148 flyback diode, calibration button), plus `2827928_gerber.zip` as submitted on ILIAS.
-- `simulation/`: KiCad/ngspice simulation of the motor driver. This is a **simulation**; the motor values (40 Ω + 100 µH) are assumptions.
+- `simulation/`: KiCad/ngspice simulation of the motor driver. This is a **simulation**; the motor model is an assumption.
 
 ## Status
 - Real test so far: IMU readings and bad-posture detection over Serial. Vibration and the add-on board are not tested on hardware yet.
